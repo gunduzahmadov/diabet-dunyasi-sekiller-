@@ -46,3 +46,6 @@
 2026-11-27 — B — REELS — Uşağın boyu: nə vaxt narahat olmalı? (AAP, HealthyChildren.org) — https://www.healthychildren.org/English/health-issues/conditions/Glands-Growth-Disorders/Pages/When-a-Child-is-Unusually-Short.aspx
 2026-11-27 — A→C paylaşım
 2026-11-27 — A→TikTok
+2026-11-28 — A — REELS — Diabetdə təzyiq: 120 hədəfi lazımdırmı? (OPTIMAL-DIABETES, NEJM/AHA 2026) — https://www.healio.com/news/cardiology/20261118/intensive-blood-pressure-lowering-did-not-significantly-cut-cv-events-in-type-2-diabetes
+2026-11-28 — A→B/C paylaşım
+2026-11-28 — A→TikTok
