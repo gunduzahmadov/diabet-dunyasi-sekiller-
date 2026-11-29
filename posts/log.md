@@ -49,3 +49,6 @@
 2026-11-28 — A — REELS — Diabetdə təzyiq: 120 hədəfi lazımdırmı? (OPTIMAL-DIABETES, NEJM/AHA 2026) — https://www.healio.com/news/cardiology/20261118/intensive-blood-pressure-lowering-did-not-significantly-cut-cv-events-in-type-2-diabetes
 2026-11-28 — A→B/C paylaşım
 2026-11-28 — A→TikTok
+2026-11-29 — A — REELS — Tip 1 diabet: beta-hüceyrələri PET/KT ilə görmək (Radboud UMC, J Nucl Med) — https://www.eurekalert.org/news-releases/1153364
+2026-11-29 — A→B/C paylaşım
+2026-11-29 — A→TikTok
