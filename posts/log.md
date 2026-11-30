@@ -52,3 +52,7 @@
 2026-11-29 — A — REELS — Tip 1 diabet: beta-hüceyrələri PET/KT ilə görmək (Radboud UMC, J Nucl Med) — https://www.eurekalert.org/news-releases/1153364
 2026-11-29 — A→B/C paylaşım
 2026-11-29 — A→TikTok
+2026-11-30 — A — REELS — Tip 2 diabetdə hərəkət nə verir? (18 485 böyük, BJSM 2026, müşahidə) — https://iol.co.za/lifestyle/health/2026-11-28-moving-more-could-help-people-with-diabetes-manage-blood-sugar-and-reduce-heart-risks-study-finds/
+2026-11-30 — C — REELS — 6–11 yaşda semaqlutid: STEP Young (NEJM 2026, ObesityWeek) — https://www.healio.com/news/endocrinology/20261116/wegovy-leads-to-substantial-bmi-decrease-for-children-aged-6-to-11-years-with-obesity
+2026-11-30 — A→B paylaşım
+2026-11-30 — A→TikTok
