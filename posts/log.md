@@ -56,3 +56,7 @@
 2026-11-30 — C — REELS — 6–11 yaşda semaqlutid: STEP Young (NEJM 2026, ObesityWeek) — https://www.healio.com/news/endocrinology/20261116/wegovy-leads-to-substantial-bmi-decrease-for-children-aged-6-to-11-years-with-obesity
 2026-11-30 — A→B paylaşım
 2026-11-30 — A→TikTok
+2026-12-01 — A — REELS — Tip 1 diabet: anadan, yoxsa atadan? (TEDDY, 6942 uşaq, Diabetes Care 2026) — https://news.cuanschutz.edu/news-stories/cu-anschutz-led-study-finds-that-genetic-risk-does-not-explain-the-maternal-effect-in-type-1-diabetes
+2026-12-01 — B — REELS — Uşaqda artıq çəki: ailə nə edə bilər? (CDC, AAP) — https://www.cdc.gov/obesity/family-action/index.html
+2026-12-01 — A→C paylaşım
+2026-12-01 — A→TikTok
