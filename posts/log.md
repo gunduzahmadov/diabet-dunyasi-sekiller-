@@ -60,3 +60,5 @@
 2026-12-01 — B — REELS — Uşaqda artıq çəki: ailə nə edə bilər? (CDC, AAP) — https://www.cdc.gov/obesity/family-action/index.html
 2026-12-01 — A→C paylaşım
 2026-12-01 — A→TikTok
+2026-12-02 — A — REELS — Çirkli hava qan şəkərinə təsir edirmi? (Alman Diabet Tədqiqatı, 1120 nəfər, Diabetologia 2026, müşahidə) — https://www.eurekalert.org/news-releases/1153780
+2026-12-02 — A→TikTok
