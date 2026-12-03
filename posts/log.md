@@ -62,3 +62,7 @@
 2026-12-01 — A→TikTok
 2026-12-02 — A — REELS — Çirkli hava qan şəkərinə təsir edirmi? (Alman Diabet Tədqiqatı, 1120 nəfər, Diabetologia 2026, müşahidə) — https://www.eurekalert.org/news-releases/1153780
 2026-12-02 — A→TikTok
+2026-12-03 — A — REELS — Diabeti geri döndərən ilk ölkə: Mavriki (1987–2021, 7 sorğu, Lancet Diabetes Endocrinol 2026) — https://www.news-medical.net/news/20261001/Mauritius-becomes-first-country-to-reverse-type-2-diabetes-epidemic.aspx
+2026-12-03 — C — REELS — Uşaqlarda tip 1 diabet: gecikmiş diaqnozun risk amilləri (Stanford, 197 gənc, J Endocr Soc 2026) — https://academic.oup.com/jes/article/10/12/bvag261/9026234
+2026-12-03 — A→B paylaşım
+2026-12-03 — A→TikTok
