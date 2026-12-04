@@ -66,3 +66,7 @@
 2026-12-03 — C — REELS — Uşaqlarda tip 1 diabet: gecikmiş diaqnozun risk amilləri (Stanford, 197 gənc, J Endocr Soc 2026) — https://academic.oup.com/jes/article/10/12/bvag261/9026234
 2026-12-03 — A→B paylaşım
 2026-12-03 — A→TikTok
+2026-12-04 — A — REELS — Semaqlutid tableti: FDA 25 mq dozanı təsdiqlədi (PIONEER PLUS, Lancet 2023) — https://www.ajmc.com/view/fda-approves-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes
+2026-12-04 — B — REELS — Erkən cinsi inkişaf: valideynlər nəyə diqqət etməli (Nemours KidsHealth) — https://kidshealth.org/RadyChildrens/en/parents/precocious.html
+2026-12-04 — A→C paylaşım
+2026-12-04 — A→TikTok
