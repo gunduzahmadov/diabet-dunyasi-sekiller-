@@ -70,3 +70,6 @@
 2026-12-04 — B — REELS — Erkən cinsi inkişaf: valideynlər nəyə diqqət etməli (Nemours KidsHealth) — https://kidshealth.org/RadyChildrens/en/parents/precocious.html
 2026-12-04 — A→C paylaşım
 2026-12-04 — A→TikTok
+2026-12-05 — A — REELS — Nəqliyyat səsi və tip 2 diabet riski (8 Skandinaviya kohortu, 142 min+, EHP 2026, müşahidə) — https://news.ki.se/traffic-noise-linked-to-increased-risk-of-type-2-diabetes
+2026-12-05 — A→B/C paylaşım
+2026-12-05 — A→TikTok
