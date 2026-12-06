@@ -73,3 +73,6 @@
 2026-12-05 — A — REELS — Nəqliyyat səsi və tip 2 diabet riski (8 Skandinaviya kohortu, 142 min+, EHP 2026, müşahidə) — https://news.ki.se/traffic-noise-linked-to-increased-risk-of-type-2-diabetes
 2026-12-05 — A→B/C paylaşım
 2026-12-05 — A→TikTok
+2026-12-06 — A — REELS — Diabet Alzheimer qan testinə təsir edirmi? (p-tau217, 179 nəfər, Neurology 2026, kəsik tədqiqat) — https://doi.org/10.1212/WNL.0000000000218761
+2026-12-06 — A→B/C paylaşım
+2026-12-06 — A→TikTok
