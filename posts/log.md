@@ -76,3 +76,7 @@
 2026-12-06 — A — REELS — Diabet Alzheimer qan testinə təsir edirmi? (p-tau217, 179 nəfər, Neurology 2026, kəsik tədqiqat) — https://doi.org/10.1212/WNL.0000000000218761
 2026-12-06 — A→B/C paylaşım
 2026-12-06 — A→TikTok
+2026-12-07 — A — REELS — Sadə model diabet riskini AI qədər tapır (NHANES, 35 453 böyük, 18 alqoritm, Sci Rep 2026, kəsik tədqiqat) — https://www.nature.com/articles/s41598-026-69827-2
+2026-12-07 — C — REELS — ISPAD 2026: DKA və HHS üzrə yeni tövsiyələr (Horm Res Paediatr, 3.12.2026) — https://academic.oup.com/hrp/advance-article/doi/10.1159/hrp/adaag078/9185916
+2026-12-07 — A→B paylaşım
+2026-12-07 — A→TikTok
