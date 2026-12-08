@@ -80,3 +80,7 @@
 2026-12-07 — C — REELS — ISPAD 2026: DKA və HHS üzrə yeni tövsiyələr (Horm Res Paediatr, 3.12.2026) — https://academic.oup.com/hrp/advance-article/doi/10.1159/hrp/adaag078/9185916
 2026-12-07 — A→B paylaşım
 2026-12-07 — A→TikTok
+2026-12-08 — A — REELS — İnsulin inək südündən? (ABŞ sorğusu, 386 diabetli böyük, Agric Resour Econ Rev 2026) — https://scienmag.com/affordability-was-top-reason-for-openness-to-cow-made-insulin-survey-finds
+2026-12-08 — B — REELS — Uşaqda tip 1 diabet: 4 əlamət (NHS, Diabetes Australia 4T) — https://www.nhs.uk/conditions/type-1-diabetes/about-type-1-diabetes/symptoms-and-getting-diagnosed/
+2026-12-08 — A→C paylaşım
+2026-12-08 — A→TikTok
