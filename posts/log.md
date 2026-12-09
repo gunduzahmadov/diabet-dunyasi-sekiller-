@@ -84,3 +84,5 @@
 2026-12-08 — B — REELS — Uşaqda tip 1 diabet: 4 əlamət (NHS, Diabetes Australia 4T) — https://www.nhs.uk/conditions/type-1-diabetes/about-type-1-diabetes/symptoms-and-getting-diagnosed/
 2026-12-08 — A→C paylaşım
 2026-12-08 — A→TikTok
+2026-12-09 — A — REELS — Qan şəkəri sabahkı əhvala təsir edirmi? (PRO-MENTAL, 400 nəfər, 14 gün, EASD 2026, müşahidə, konqres təqdimatı) — https://www.sciencedaily.com/releases/2026/12/261203012936.htm
+2026-12-09 — A→TikTok
