@@ -86,3 +86,7 @@
 2026-12-08 — A→TikTok
 2026-12-09 — A — REELS — Qan şəkəri sabahkı əhvala təsir edirmi? (PRO-MENTAL, 400 nəfər, 14 gün, EASD 2026, müşahidə, konqres təqdimatı) — https://www.sciencedaily.com/releases/2026/12/261203012936.htm
 2026-12-09 — A→TikTok
+2026-12-10 — A — REELS — Diabet və ürək çatışmazlığı: GLP-1 nə verir? (PRAISE-HFpEF, 1820 veteran, JAHA 2026, müşahidə) — https://doi.org/10.1161/JAHA.126.050387
+2026-12-10 — C — REELS — ISPAD 2026: diabetdə psixoloji yardım (Horm Res Paediatr, 14.11.2026) — https://doi.org/10.1159/hrp/adaag066
+2026-12-10 — A→B paylaşım
+2026-12-10 — A→TikTok
