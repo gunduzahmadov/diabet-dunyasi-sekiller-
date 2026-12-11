@@ -90,3 +90,7 @@
 2026-12-10 — C — REELS — ISPAD 2026: diabetdə psixoloji yardım (Horm Res Paediatr, 14.11.2026) — https://doi.org/10.1159/hrp/adaag066
 2026-12-10 — A→B paylaşım
 2026-12-10 — A→TikTok
+2026-12-11 — A — REELS — Psixi sağlamlıq diabetin gedişinə təsir edir (135 tədqiqat, 6 mln+ diabetli, eClinicalMedicine 2026, müşahidə meta-analizi) — https://pmc.ncbi.nlm.nih.gov/articles/PMC13849382
+2026-12-11 — B — REELS — Uşaqda tip 2 diabet: risk kimdədir? (CDC, Mayo Clinic) — https://www.cdc.gov/diabetes/prevention-type-2/type-2-diabetes-in-kids.html
+2026-12-11 — A→C paylaşım
+2026-12-11 — A→TikTok
