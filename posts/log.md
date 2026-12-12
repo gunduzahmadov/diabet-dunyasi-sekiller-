@@ -94,3 +94,6 @@
 2026-12-11 — B — REELS — Uşaqda tip 2 diabet: risk kimdədir? (CDC, Mayo Clinic) — https://www.cdc.gov/diabetes/prevention-type-2/type-2-diabetes-in-kids.html
 2026-12-11 — A→C paylaşım
 2026-12-11 — A→TikTok
+2026-12-12 — A — REELS — Diabet riski əzələdə də gizlənir (287 biopsiya, 456 880 nüvə, Nature Genetics 2026, genetik tədqiqat) — https://www.michiganmedicine.org/health-lab/largest-study-its-kind-maps-type-2-diabetes-risk-muscle-one-cell-time
+2026-12-12 — A→B/C paylaşım
+2026-12-12 — A→TikTok
