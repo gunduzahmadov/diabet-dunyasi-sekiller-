@@ -100,3 +100,7 @@
 2026-12-13 — A — REELS — Yeni GLP-1 tableti tip 2 diabet üçün: FDA orforqliprona ikinci göstəriş verdi (ACHIEVE, 5 sınaq, 6000+ böyük) — https://www.ajmc.com/view/fda-expands-orforglipron-approval-to-adults-with-type-2-diabetes
 2026-12-13 — A→B/C paylaşım
 2026-12-13 — A→TikTok
+2026-12-14 — A — REELS — ADA 2027: diabetdə yeni müalicə standartları (Standards of Care 2027, Diabetes Care) — https://www.biospace.com/press-releases/the-american-diabetes-association-releases-the-standards-of-care-in-diabetes-2027
+2026-12-14 — C — REELS — CAH: insulin və renin yetərsiz müalicəni göstərir (81 pasiyent, 4 mərkəz, Eur J Endocrinol 2026) — https://doi.org/10.1093/ejendo/lvag208
+2026-12-14 — A→B paylaşım
+2026-12-14 — A→TikTok
