@@ -104,3 +104,7 @@
 2026-12-14 — C — REELS — CAH: insulin və renin yetərsiz müalicəni göstərir (81 pasiyent, 4 mərkəz, Eur J Endocrinol 2026) — https://doi.org/10.1093/ejendo/lvag208
 2026-12-14 — A→B paylaşım
 2026-12-14 — A→TikTok
+2026-12-15 — A — REELS — Tip 1 diabet: ümid verən üsul işləmədi (aşağı dozalı IL-2, DIABIL-2, 141 nəfər, faza 2b, Lancet Diabetes Endocrinol 2026) — https://doi.org/10.1016/S2213-8587(26)00191-9
+2026-12-15 — B — REELS — Körpədə anadangəlmə hipotireoz: erkən test vacibdir (Nemours KidsHealth, Cleveland Clinic) — https://kidshealth.org/CHOC/en/parents/congenital-hypothyroidism.html
+2026-12-15 — A→C paylaşım
+2026-12-15 — A→TikTok
