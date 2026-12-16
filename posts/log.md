@@ -108,3 +108,5 @@
 2026-12-15 — B — REELS — Körpədə anadangəlmə hipotireoz: erkən test vacibdir (Nemours KidsHealth, Cleveland Clinic) — https://kidshealth.org/CHOC/en/parents/congenital-hypothyroidism.html
 2026-12-15 — A→C paylaşım
 2026-12-15 — A→TikTok
+2026-12-16 — A — REELS — Qoz-fındıq, bağırsaq bakteriyaları və tip 2 diabet (7738 nəfər, 8 bakteriya növü, Gut 2026, müşahidə) — https://doi.org/10.1136/gutjnl-2026-339515
+2026-12-16 — A→TikTok
