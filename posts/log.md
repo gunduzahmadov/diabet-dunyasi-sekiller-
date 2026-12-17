@@ -110,3 +110,7 @@
 2026-12-15 — A→TikTok
 2026-12-16 — A — REELS — Qoz-fındıq, bağırsaq bakteriyaları və tip 2 diabet (7738 nəfər, 8 bakteriya növü, Gut 2026, müşahidə) — https://doi.org/10.1136/gutjnl-2026-339515
 2026-12-16 — A→TikTok
+2026-12-17 — A — REELS — Qidanın keyfiyyəti, yoxsa emal dərəcəsi? (203 275 nəfər, 3 ABŞ kohortu, Eur Heart J 2026, müşahidə) — https://doi.org/10.1093/eurheartj/ehag957
+2026-12-17 — C — REELS — Uşaqlarda adrenokortikal karsinoma: proqnoz (155 pasiyent, 15 mərkəz, Eur J Endocrinol 2026, retrospektiv) — https://doi.org/10.1093/ejendo/lvag224
+2026-12-17 — A→B paylaşım
+2026-12-17 — A→TikTok
