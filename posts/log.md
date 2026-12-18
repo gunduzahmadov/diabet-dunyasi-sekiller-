@@ -114,3 +114,7 @@
 2026-12-17 — C — REELS — Uşaqlarda adrenokortikal karsinoma: proqnoz (155 pasiyent, 15 mərkəz, Eur J Endocrinol 2026, retrospektiv) — https://doi.org/10.1093/ejendo/lvag224
 2026-12-17 — A→B paylaşım
 2026-12-17 — A→TikTok
+2026-12-18 — A — REELS — Həftədə bir iynə: yeni GLP-1 sınağı (utreqlutid, 16 həftə, ObesityWeek 2026, aralıq nəticə) — https://www.healio.com/news/endocrinology/20261215/longacting-glp1-reduces-weight-hba1c-at-16-weeks-for-adults-with-type-2-diabetes
+2026-12-18 — B — REELS — Oğlanda döş böyüməsi: narahat olmalı? (pubertal ginekomastiya, Nationwide Children's) — https://www.nationwidechildrens.org/conditions/gynecomastia
+2026-12-18 — A→C paylaşım
+2026-12-18 — A→TikTok
