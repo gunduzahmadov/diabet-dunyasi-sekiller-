@@ -118,3 +118,6 @@
 2026-12-18 — B — REELS — Oğlanda döş böyüməsi: narahat olmalı? (pubertal ginekomastiya, Nationwide Children's) — https://www.nationwidechildrens.org/conditions/gynecomastia
 2026-12-18 — A→C paylaşım
 2026-12-18 — A→TikTok
+2026-12-19 — A — REELS — Qidadakı kimyəvi qatqılar və diabet (NutriNet-Santé, 108 758 nəfər, 51 maddə, PLOS Medicine 2026, müşahidə) — https://www.pharmacytimes.com/view/food-contaminants-tied-to-diabetes-hypertension-and-cvd-risk
+2026-12-19 — A→B/C paylaşım
+2026-12-19 — A→TikTok
