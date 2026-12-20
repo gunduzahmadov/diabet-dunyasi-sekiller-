@@ -121,3 +121,6 @@
 2026-12-19 — A — REELS — Qidadakı kimyəvi qatqılar və diabet (NutriNet-Santé, 108 758 nəfər, 51 maddə, PLOS Medicine 2026, müşahidə) — https://www.pharmacytimes.com/view/food-contaminants-tied-to-diabetes-hypertension-and-cvd-risk
 2026-12-19 — A→B/C paylaşım
 2026-12-19 — A→TikTok
+2026-12-20 — A — REELS — Sensor, yoxsa barmaqdan test? CGM insulin alan tip 2 diabetdə (360 nəfər, 50 klinika, 12 ay, Ann Intern Med 2026, klaster-randomizə) — https://medicaldialogues.in/diabetes-endocrinology/news/continuous-glucose-monitoring-modestly-improves-hba1c-in-insulin-treated-type-2-diabetes-study-184423
+2026-12-20 — A→B/C paylaşım
+2026-12-20 — A→TikTok
