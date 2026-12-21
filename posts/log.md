@@ -124,3 +124,7 @@
 2026-12-20 — A — REELS — Sensor, yoxsa barmaqdan test? CGM insulin alan tip 2 diabetdə (360 nəfər, 50 klinika, 12 ay, Ann Intern Med 2026, klaster-randomizə) — https://medicaldialogues.in/diabetes-endocrinology/news/continuous-glucose-monitoring-modestly-improves-hba1c-in-insulin-treated-type-2-diabetes-study-184423
 2026-12-20 — A→B/C paylaşım
 2026-12-20 — A→TikTok
+2026-12-21 — A — REELS — Diabetin gizli səbəbi DNT-nin unudulmuş hissəsində (autoimmun neonatal diabet, 19 uşaq, RNU4ATAC/RNU6ATAC, Am J Hum Genet 2026, nadir xəstəlik) — https://www.sciencedaily.com/releases/2026/12/261215225744.htm
+2026-12-21 — C — REELS — Aşağı boyda dərman müalicəsi: yeni icmal (Endocrine Reviews 2026, KIGS 83 803 uşaq) — https://doi.org/10.1210/endrev/bnag039
+2026-12-21 — A→B paylaşım
+2026-12-21 — A→TikTok
