@@ -128,3 +128,7 @@
 2026-12-21 — C — REELS — Aşağı boyda dərman müalicəsi: yeni icmal (Endocrine Reviews 2026, KIGS 83 803 uşaq) — https://doi.org/10.1210/endrev/bnag039
 2026-12-21 — A→B paylaşım
 2026-12-21 — A→TikTok
+2026-12-22 — A — REELS — Şəkər dərmanı iltihabı azaldır? (empaqliflozin, 16 qadın, prediabet, Circulation 2026, pilot) — https://www.sciencedaily.com/releases/2026/12/261214013832.htm
+2026-12-22 — B — REELS — Uşaqda raxit: D vitamini niyə vacibdir? (NHS) — https://www.nhs.uk/conditions/rickets-and-osteomalacia/
+2026-12-22 — A→C paylaşım
+2026-12-22 — A→TikTok
