@@ -132,3 +132,5 @@
 2026-12-22 — B — REELS — Uşaqda raxit: D vitamini niyə vacibdir? (NHS) — https://www.nhs.uk/conditions/rickets-and-osteomalacia/
 2026-12-22 — A→C paylaşım
 2026-12-22 — A→TikTok
+2026-12-23 — A — REELS — Tip 1 diabetdə ilk gen terapiyası (RELIEVE, faza 1/2, ilk iştirakçı, 29 planlanan, nəticə yoxdur) — https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489
+2026-12-23 — A→TikTok
