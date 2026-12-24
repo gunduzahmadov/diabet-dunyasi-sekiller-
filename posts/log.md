@@ -134,3 +134,7 @@
 2026-12-22 — A→TikTok
 2026-12-23 — A — REELS — Tip 1 diabetdə ilk gen terapiyası (RELIEVE, faza 1/2, ilk iştirakçı, 29 planlanan, nəticə yoxdur) — https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489
 2026-12-23 — A→TikTok
+2026-12-24 — A — REELS — Arıqlama əməliyyatı və bağırsaq bakteriyaları (Oseberg, 77 nəfər, 5 il, Nature Metabolism 2026, müşahidə təhlili) — https://www.news-medical.net/news/20261221/Gut-bacteria-may-help-explain-why-diabetes-goes-into-remission-after-weight-loss-surgery.aspx
+2026-12-24 — C — REELS — Tirzepatid və uşaqlarda hiperfiltrasiya (SURPASS-PEDS, 99 pasiyent, 30 həftə, Diabetes Care 2026) — https://doi.org/10.2337/dc26-1647
+2026-12-24 — A→B paylaşım
+2026-12-24 — A→TikTok
