@@ -138,3 +138,8 @@
 2026-12-24 — C — REELS — Tirzepatid və uşaqlarda hiperfiltrasiya (SURPASS-PEDS, 99 pasiyent, 30 həftə, Diabetes Care 2026) — https://doi.org/10.2337/dc26-1647
 2026-12-24 — A→B paylaşım
 2026-12-24 — A→TikTok
+2026-12-25 — A — REELS — Aralıq dənizi pəhrizi + hərəkət: tip 2 diabet riski 31% az (PREDIMED-Plus, 4746 nəfər, 6 il, Ann Intern Med 2025, randomizə; əlavə sonlanma) — https://www.sciencedaily.com/releases/2026/12/261222034052.htm
+2026-12-25 — B — REELS — Uşaqda tiroidin artıq işləməsi: əlamətlər (hipertireoz, Qreyvs, Nemours KidsHealth) — https://kidshealth.org/RadyChildrens/en/parents/hyperthyroidism.html
+2026-12-25 — A→C paylaşım
+2026-12-25 — A→TikTok
+2026-12-25 — B→Facebook
