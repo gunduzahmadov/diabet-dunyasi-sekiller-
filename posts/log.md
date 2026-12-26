@@ -143,3 +143,7 @@
 2026-12-25 — A→C paylaşım
 2026-12-25 — A→TikTok
 2026-12-25 — B→Facebook
+2026-12-26 — A — REELS — Diabet texnologiyası: köməkçi lazımdırmı? (IMPACT, 148 nəfər, tip 1 diabet, 6 ay, JAMA Netw Open 2026, randomizə; əsas fərq əhəmiyyətsiz) — https://doi.org/10.1001/jamanetworkopen.2026.48988
+2026-12-26 — A→B/C paylaşım
+2026-12-26 — A→TikTok
+2026-12-26 — B→Facebook
