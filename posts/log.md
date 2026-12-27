@@ -147,3 +147,7 @@
 2026-12-26 — A→B/C paylaşım
 2026-12-26 — A→TikTok
 2026-12-26 — B→Facebook
+2026-12-27 — A — REELS — Ağıllı saat diabeti tuta bilərmi? (saat EKQ-si + süni intellekt, 322 nəfər, 22 hal, Cardiovasc Diabetol 2026, kəşfiyyat tədqiqatı) — https://doi.org/10.1186/s12933-026-03450-3
+2026-12-27 — A→B/C paylaşım
+2026-12-27 — A→TikTok
+2026-12-27 — B→Facebook
