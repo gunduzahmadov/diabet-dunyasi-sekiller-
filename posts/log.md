@@ -151,3 +151,8 @@
 2026-12-27 — A→B/C paylaşım
 2026-12-27 — A→TikTok
 2026-12-27 — B→Facebook
+2026-12-28 — A — REELS — Yemək saatı şəkərə təsir edirmi? (vaxtla məhdud qidalanma, 13 tədqiqat, 544 nəfər, Frontiers in Nutrition 2026, meta-analiz) — https://medicaldialogues.in/diabetes-endocrinology/news/time-restricted-eating-may-modestly-improve-glycemic-control-in-type-2-diabetes-study-184790
+2026-12-28 — C — REELS — Anadangəlmə hipotireozda tiroksinə rezistentlik (RETH, 508 uşaq, JCEM 2026, retrospektiv) — https://doi.org/10.1210/clinem/dgag512
+2026-12-28 — A→B paylaşım
+2026-12-28 — A→TikTok
+2026-12-28 — B→Facebook
