@@ -156,3 +156,8 @@
 2026-12-28 — A→B paylaşım
 2026-12-28 — A→TikTok
 2026-12-28 — B→Facebook
+2026-12-29 — A — REELS — Diabetdə göz müayinəsi unudulur (BRFSS 2022–2024, 48 713 nəfər, 72,8% son 1 ildə yoxlanıb, CDC MMWR 2026, sorğu) — https://www.healio.com/news/optometry/20261228/study-more-than-a-quarter-of-diabetes-patients-not-assessed-for-dr-in-past-year
+2026-12-29 — B — REELS — Diabetli uşaqda şəkər düşəndə (hipoqlikemiya: səbəblər, əlamətlər, ilk yardım; Nemours KidsHealth) — https://kidshealth.org/NAPNAP/en/parents/hypoglycemia.html
+2026-12-29 — A→C paylaşım
+2026-12-29 — A→TikTok
+2026-12-29 — B→Facebook
