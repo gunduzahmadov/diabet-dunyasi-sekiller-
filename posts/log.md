@@ -161,3 +161,5 @@
 2026-12-29 — A→C paylaşım
 2026-12-29 — A→TikTok
 2026-12-29 — B→Facebook
+2026-12-30 — A — REELS — Menopauza və insulinə rezistentlik (SWAN, 1315 qadın, keçid dövründə HOMA-IR ildə 4,3% artır, JCI Insight 2026, müşahidə tədqiqatı) — https://insight.jci.org/articles/view/206342
+2026-12-30 — A→TikTok
