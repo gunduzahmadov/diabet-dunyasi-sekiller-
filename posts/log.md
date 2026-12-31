@@ -163,3 +163,8 @@
 2026-12-29 — B→Facebook
 2026-12-30 — A — REELS — Menopauza və insulinə rezistentlik (SWAN, 1315 qadın, keçid dövründə HOMA-IR ildə 4,3% artır, JCI Insight 2026, müşahidə tədqiqatı) — https://insight.jci.org/articles/view/206342
 2026-12-30 — A→TikTok
+2026-12-31 — A — REELS — Yeni il süfrəsi və diabet (CDC bayram tövsiyələri: 20 dəq yavaş yemək, 10 dəq gəzinti, ½ boşqab tərəvəz, spirtli içki) — https://www.cdc.gov/diabetes/healthy-eating/5-healthy-eating-tips-holidays.html
+2026-12-31 — C — REELS — Gənclərdə tip 2 diabet: kimlərdə daha çox? (PAPAYA, ~1,8 mln 10–30 yaşlı, 9859 hal, Diabetes Care 2026, retrospektiv kohort) — https://doi.org/10.2337/dca26-0086
+2026-12-31 — A→B paylaşım
+2026-12-31 — A→TikTok
+2026-12-31 — B→Facebook
