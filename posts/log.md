@@ -168,3 +168,8 @@
 2026-12-31 — A→B paylaşım
 2026-12-31 — A→TikTok
 2026-12-31 — B→Facebook
+2027-01-01 — A — REELS — Köhnə pestisidlər və tip 2 diabet (Tromsø, 145 xəstə + 145 nəzarət, OR 2,14 və 1,78, Front Environ Health 2026, nested case-control) — https://scienmag.com/repeated-pollutant-measurements-linked-with-later-type-2-diabetes/
+2027-01-01 — B — REELS — Uşağın boynunda şişkinlik: guatr nədir? (Nemours KidsHealth) — https://kidshealth.org/CHOC/en/parents/goiter.html
+2027-01-01 — A→C paylaşım
+2027-01-01 — A→TikTok
+2027-01-01 — B→Facebook
