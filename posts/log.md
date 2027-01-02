@@ -173,3 +173,7 @@
 2027-01-01 — A→C paylaşım
 2027-01-01 — A→TikTok
 2027-01-01 — B→Facebook
+2027-01-02 — A — REELS — Diabetin beşinci tipi rəsmən tanındı (qidalanma çatışmazlığı ilə bağlı diabet, ADA Standards of Care 2027; IDF 2025-də «tip 5»; ~25 mln təxmini) — https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027
+2027-01-02 — A→B/C paylaşım
+2027-01-02 — A→TikTok
+2027-01-02 — B→Facebook
